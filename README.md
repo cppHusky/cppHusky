@@ -66,12 +66,12 @@ them. If you want to know more about this puzzle, please visit the site
     ++++++              ++              ++++++      and successors, BYR
     ++++++++++++++++++++++++++++++++++++++++++      Docs is still
       +++++++++++++++++++++++++++++++++++++++       going well. If you
-                                                     want to know more
+                                                    want to know more
     ++++++++++++++++++++++++++++++++++++++++++      about the
    ++++++++++++++++++++++++++++++++++++++++++++     organization and its
  ++++++++++++++++++            ++++++++++++++++++   projects, please
 ++++++++++++++++++++++++++++++++++++++++++++++++++  visit the site
-                                                     [https://byrdocs.org]
+                                                   [https://byrdocs.org]
               ^ The logo of BYR Docs                and our GitHub
                                                     Organization page
 [https://github.com/orgs/byrdocs].
