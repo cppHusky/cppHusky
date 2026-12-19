@@ -27,7 +27,7 @@ man, yes definitely   XXxxxX$xXx$X;;+;;;;;;+++++++x;;;X++;;;+++xxXXX+
 I am. I used to       xxxx+xx+xXXXx$x;+;;;;;;+++++xxx+++++XxXXx+x++
 climb mountains when  XXXXxxxxx++xxxxx$x;;;;;;;;x+x+xxXXXxx+;;+
 living in China,
-because I have no                    ^ My avator, a husky
+because I have no                    ^ My avatar, a husky
 money, no girlfriend.
 After moving to Japan, I no longer climb because I cannot afford the
 transportations to mountain. Now I am staying in my room every day,
